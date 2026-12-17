@@ -7,12 +7,6 @@ namespace dnsimple.Services
             return $"/{accountId}/billing/charges";
         }
 
-        public static string CollaboratorsPath(long accountId,
-            string domainIdentifier)
-        {
-            return $"{DomainPath(accountId, domainIdentifier)}/collaborators";
-        }
-
         public static string DeleteDomainPath(long accountId,
             string domainIdentifier)
         {
@@ -92,13 +86,6 @@ namespace dnsimple.Services
         {
             return
                 $"{LetsEncryptCertificateRenewalPath(accountId, domainName, certificateId)}/{certificateRenewalId}/issue";
-        }
-
-        public static string RemoveCollaboratorPath(long accountId,
-            string domainIdentifier, long collaboratorId)
-        {
-            return
-                $"{CollaboratorsPath(accountId, domainIdentifier)}/{collaboratorId}";
         }
 
         public static string DsRecordsPath(long accountId,

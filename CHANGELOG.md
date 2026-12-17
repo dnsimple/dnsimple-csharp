@@ -2,6 +2,12 @@
 
 This project uses [Semantic Versioning 2.0.0](http://semver.org/), the format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## Unreleased
+
+### Removed
+
+- Removed the unused `Paths.CollaboratorsPath` and `Paths.RemoveCollaboratorPath`. The methods that used them were removed in 0.20.0.
+
 ## 3.0.0 - 2026-09-22
 
 ### Added
